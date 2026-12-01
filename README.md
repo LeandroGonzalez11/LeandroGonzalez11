@@ -55,8 +55,7 @@ Soy **bachiller informático** y **desarrollador web**. Me gusta construir cosas
 ## 📈 Actividad
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LeandroGonzalez11&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=38BDF8&icon_color=00BFFF&text_color=ffffff&locale=es" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroGonzalez11&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=38BDF8&text_color=ffffff&locale=es" height="165" />
+  <img src="https://streak-stats.demolab.com?user=LeandroGonzalez11&background=0D0D0D&ring=38BDF8&fire=00BFFF&currStreakLabel=38BDF8&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=1C1C1C&hide_border=true&locale=es" alt="Racha de contribuciones" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:0D0D0D&height=110&section=footer" width="100%"/>
